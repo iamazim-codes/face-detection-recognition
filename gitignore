@@ -1,0 +1,5 @@
+dataset/
+output/
+chat_log.txt
+__pycache__/
+*.pyc
